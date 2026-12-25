@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 208" width="1000" height="208">
+<defs>
+ <linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#101b32"/><stop offset="1" stop-color="#123942"/></linearGradient>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.1" fill="#90dacb" opacity=".24"/></pattern>
+</defs>
+<rect width="1000" height="208" rx="20" fill="url(#bg)"/>
+<rect x="520" width="470" height="208" fill="url(#dots)"/>
+<g font-family="system-ui,sans-serif">
+<text x="44" y="101" font-size="55" font-weight="700" letter-spacing="-2" fill="#f7fbff">JianGuo Cai</text>
+<text x="47" y="145" fill="#8be5d2" font-size="23">Personal agents &amp; developer tools</text></g>
+<g fill="none" stroke-width="3" stroke-linecap="round">
+<path d="M564 51 H630 C685 51 662 104 720 104 H922 M564 157 H630 C685 157 662 104 720 104 M564 104 H720" stroke="#60d9c4"/>
+<path d="M798 104 H826 L836 83 L850 126 L860 104 H904" stroke="#193945" stroke-width="9"/><path d="M798 104 H826 L836 83 L850 126 L860 104 H904" stroke="#ffd395"/>
+<g stroke="#8de8d5" fill="#123942"><circle cx="564" cy="51" r="7"/><circle cx="564" cy="104" r="7"/><circle cx="564" cy="157" r="7"/><rect x="724" y="83" width="42" height="42" rx="11"/></g></g>
+<circle cx="745" cy="104" r="7" fill="#80efda"/><circle cx="922" cy="104" r="21" fill="#ffd395" opacity=".15"/><circle cx="922" cy="104" r="9" fill="#ffd395"/></svg>
